@@ -23,8 +23,5 @@ Logistic regression finds more of the customers who churn, at the cost of more f
 ## Findings
 Month-to-month contracts and no online security or tech support go with more churn. Longer tenure and two-year contracts go with less.
 
-## Known limitation
-The scaler is fitted before the train/test split. It should be fitted on the training data only.
-
 ## Run
 Open `Churn_Prediction.ipynb` in Google Colab and upload `Churn.xls`.
